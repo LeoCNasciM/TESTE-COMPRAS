@@ -1,0 +1,80 @@
+{
+"fornecedores": [
+{
+"id": "edgartown",
+"nome": "Edgartown Hardware, Inc.",
+"contas": {
+"builders": "12001102",
+"landscape": "12001417",
+"roofing": "12001890",
+"pools": "12002045"
+}
+},
+{
+"id": "atlantic-roofing",
+"nome": "Atlantic Roofing Materials",
+"contas": {
+"builders": "AR-44210",
+"roofing": "AR-88301"
+}
+},
+{
+"id": "vineyard-plumbing",
+"nome": "Vineyard Plumbing & Pool Supply",
+"contas": {
+"builders": "VP-3019",
+"pools": "VP-9942"
+}
+}
+],
+"obras": [
+{
+"po": "MPB4102",
+"endereco": "142 Main Street, Edgartown",
+"empresa": "builders",
+"status": "Aberta"
+},
+{
+"po": "MPB4118",
+"endereco": "88 Ocean View Ave, Oak Bluffs",
+"empresa": "builders",
+"status": "Aberta"
+},
+{
+"po": "MPL7713",
+"endereco": "27 Chappaquiddick Rd, Edgartown",
+"empresa": "landscape",
+"status": "Aberta"
+},
+{
+"po": "MPL7740",
+"endereco": "15 South Water St, Edgartown",
+"empresa": "landscape",
+"status": "Aberta"
+},
+{
+"po": "MPR5509",
+"endereco": "64 Vineyard Haven Rd, Tisbury",
+"empresa": "roofing",
+"status": "Aberta"
+},
+{
+"po": "MPR5521",
+"endereco": "110 North Road, Chilmark",
+"empresa": "roofing",
+"status": "Aberta"
+},
+{
+"po": "MPP2204",
+"endereco": "9 Katama Bay Way, Edgartown",
+"empresa": "pools",
+"status": "Aberta"
+},
+{
+"po": "MPP2219",
+"endereco": "305 West Chop Rd, Tisbury",
+"empresa": "pools",
+"status": "Aberta"
+}
+]
+}
